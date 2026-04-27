@@ -1,0 +1,210 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #fffaf2;
+  --paper: #fffdf8;
+  --ink: #141414;
+  --pink: #ff77b7;
+  --lilac: #b8a7ff;
+  --sky: #67b9ff;
+  --butter: #ffe27a;
+  --peach: #ffb38f;
+}
+
+html,
+body {
+  background:
+    linear-gradient(rgba(20, 20, 20, 0.04) 1px, transparent 1px) 0 0 / 100% 34px,
+    radial-gradient(circle at 7% 8%, #ffd9ec 0 10%, transparent 34%),
+    radial-gradient(circle at 92% 11%, #d8e8ff 0 12%, transparent 36%),
+    var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.section-wrap {
+  @apply mx-auto max-w-6xl px-4 md:px-8;
+}
+
+.soft-card {
+  @apply rounded-3xl border-2 border-black bg-[var(--paper)];
+  box-shadow: 0 9px 0 #141414, 0 14px 28px rgba(20, 20, 20, 0.14);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, var(--pink), var(--lilac), var(--sky));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.paper-block {
+  @apply rounded-[1.65rem] border-2 border-black bg-[var(--paper)];
+  box-shadow: 0 8px 0 #141414;
+}
+
+.sticker {
+  @apply inline-flex items-center rounded-full border-2 border-black px-3 py-1 text-xs font-bold tracking-wide;
+  font-family: var(--font-head), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.sticker-pink {
+  background: var(--pink);
+  color: #111;
+}
+
+.sticker-butter {
+  background: var(--butter);
+  color: #111;
+}
+
+.sticker-lilac {
+  background: var(--lilac);
+  color: #111;
+}
+
+.sticker-sky {
+  background: var(--sky);
+  color: #111;
+}
+
+.notebook-button {
+  @apply inline-flex items-center justify-center rounded-full border-2 border-black px-5 py-3 text-sm font-extrabold transition;
+  box-shadow: 0 4px 0 #141414;
+  font-family: var(--font-head), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.notebook-button:hover {
+  transform: translateY(-2px);
+}
+
+.notebook-button:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 0 #141414;
+}
+
+.button-primary {
+  background: linear-gradient(125deg, var(--pink), var(--peach));
+  color: #111;
+}
+
+.button-secondary {
+  background: linear-gradient(125deg, var(--sky), #bde6ff);
+  color: #111;
+}
+
+.section-title {
+  @apply text-3xl leading-tight font-black md:text-5xl;
+  font-family: var(--font-head), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.section-title-highlight {
+  background: linear-gradient(180deg, transparent 58%, var(--butter) 58%);
+}
+
+.heart-shape {
+  position: relative;
+  width: 28px;
+  height: 24px;
+  transform: rotate(-45deg);
+  border: 2px solid #141414;
+  border-top: none;
+  border-right: none;
+  background: var(--pink);
+}
+
+.heart-shape::before,
+.heart-shape::after {
+  content: "";
+  position: absolute;
+  border: 2px solid #141414;
+  border-radius: 9999px;
+  background: inherit;
+}
+
+.heart-shape::before {
+  width: 28px;
+  height: 28px;
+  left: 0;
+  top: -14px;
+}
+
+.heart-shape::after {
+  width: 28px;
+  height: 28px;
+  left: 14px;
+  top: 0;
+}
+
+.dog-sticker {
+  @apply inline-flex items-center rounded-full border-2 border-black bg-white px-2.5 py-1 text-[11px] font-black text-[#222];
+  box-shadow: 0 3px 0 #141414;
+}
+
+.dog-float {
+  animation: dogFloat 4.2s ease-in-out infinite;
+}
+
+.dog-bounce {
+  animation: dogBounce 3.1s ease-in-out infinite;
+}
+
+.dog-wiggle {
+  animation: dogWiggle 2.8s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.paw-drift {
+  animation: pawDrift 6s ease-in-out infinite;
+}
+
+@keyframes dogFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes dogBounce {
+  0%, 100% { transform: translateY(0px); }
+  40% { transform: translateY(-4px); }
+  60% { transform: translateY(-1px); }
+}
+
+@keyframes dogWiggle {
+  0%, 100% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+}
+
+@keyframes pawDrift {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); opacity: 0.45; }
+  50% { transform: translate(-6px, -5px) rotate(-8deg); opacity: 0.75; }
+}
+
+@media (max-width: 768px) {
+  .dog-sticker {
+    @apply text-[10px] px-2 py-0.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dog-float,
+  .dog-bounce,
+  .dog-wiggle,
+  .paw-drift {
+    animation: none !important;
+  }
+}
+
+.type-cursor {
+  display: inline-block;
+  width: 0.62rem;
+  height: 1.15em;
+  border-radius: 2px;
+  background: #1d4ed8;
+  animation: cursorBlink 1.05s step-end infinite;
+}
+
+@keyframes cursorBlink {
+  0%, 45% { opacity: 1; }
+  46%, 100% { opacity: 0.2; }
+}

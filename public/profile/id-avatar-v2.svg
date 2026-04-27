@@ -1,0 +1,62 @@
+<svg width="991" height="1024" viewBox="0 0 991 1024" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="60" y1="40" x2="930" y2="990" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF5EA"/>
+      <stop offset="1" stop-color="#F2E7D8"/>
+    </linearGradient>
+    <linearGradient id="hair2" x1="300" y1="120" x2="710" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F2423"/>
+      <stop offset="1" stop-color="#171212"/>
+    </linearGradient>
+    <linearGradient id="face2" x1="390" y1="190" x2="620" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE4D8"/>
+      <stop offset="1" stop-color="#F2C8B5"/>
+    </linearGradient>
+    <linearGradient id="coat2" x1="220" y1="620" x2="770" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2A2E36"/>
+      <stop offset="1" stop-color="#151821"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="991" height="1024" fill="url(#bg2)"/>
+  <ellipse cx="500" cy="998" rx="380" ry="64" fill="#E8D9C7" opacity="0.68"/>
+
+  <!-- Upper body fills frame more -->
+  <path d="M150 1030C195 820 322 690 466 650H530C674 690 801 820 846 1030H150Z" fill="url(#coat2)"/>
+  <path d="M356 742L492 1020L632 742C594 699 550 674 500 666C451 675 401 701 356 742Z" fill="#FAF7F3"/>
+
+  <!-- Hair bulk -->
+  <path d="M248 392C260 205 388 112 500 112C616 112 738 204 748 392C758 582 699 720 632 781C589 821 545 841 500 841C455 841 408 821 362 781C293 719 237 580 248 392Z" fill="url(#hair2)"/>
+  <path d="M252 450C223 626 253 747 337 827C375 863 426 883 448 858C472 833 442 785 402 724C359 656 346 577 356 502L252 450Z" fill="#201617"/>
+  <path d="M742 450C770 626 742 747 658 827C620 863 569 883 547 858C523 833 553 785 593 724C636 656 649 577 640 502L742 450Z" fill="#201617"/>
+
+  <!-- Neck -->
+  <rect x="450" y="575" width="100" height="104" rx="48" fill="#F0BEA8"/>
+
+  <!-- Face (larger and centered) -->
+  <ellipse cx="500" cy="440" rx="185" ry="228" fill="url(#face2)"/>
+  <ellipse cx="430" cy="460" rx="22" ry="15" fill="#1F1719"/>
+  <ellipse cx="570" cy="460" rx="22" ry="15" fill="#1F1719"/>
+  <ellipse cx="426" cy="455" rx="7" ry="5" fill="#FFF8F2"/>
+  <ellipse cx="565" cy="455" rx="7" ry="5" fill="#FFF8F2"/>
+  <path d="M388 424C414 403 450 404 473 424" stroke="#2A1E1F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M529 424C552 404 588 403 612 424" stroke="#2A1E1F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M498 466C488 514 494 529 518 534" stroke="#C38A77" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="410" cy="534" rx="34" ry="19" fill="#F7A6AB" opacity="0.33"/>
+  <ellipse cx="590" cy="534" rx="34" ry="19" fill="#F7A6AB" opacity="0.33"/>
+  <path d="M438 582C456 603 480 613 500 613C520 613 545 603 563 582" stroke="#B65E58" stroke-width="8" stroke-linecap="round"/>
+  <path d="M449 585C464 597 482 602 500 602C518 602 536 597 551 585" stroke="#EA9B91" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Bangs and side layers -->
+  <path d="M334 322C352 216 432 158 500 156C568 154 647 213 666 322C619 283 563 264 500 264C434 264 382 283 334 322Z" fill="#281A1A"/>
+  <path d="M456 188C438 274 444 342 476 430" stroke="#3A2624" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+  <path d="M500 176C486 266 492 344 521 438" stroke="#392523" stroke-width="9" stroke-linecap="round" opacity="0.82"/>
+  <path d="M544 188C533 272 538 338 564 427" stroke="#392523" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Subtle painted texture -->
+  <g opacity="0.12">
+    <path d="M120 198C285 149 713 152 878 205" stroke="#D7C8B4" stroke-width="18" stroke-linecap="round"/>
+    <path d="M110 332C275 286 720 287 885 340" stroke="#D3C3AF" stroke-width="16" stroke-linecap="round"/>
+    <path d="M96 770C272 728 722 730 898 781" stroke="#D0C0AD" stroke-width="14" stroke-linecap="round"/>
+  </g>
+</svg>
