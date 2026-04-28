@@ -1,6 +1,12 @@
-import { prisma } from "@/lib/prisma";
+import { fallbackHomepageData } from "@/lib/fallback-data";
 
 export async function getHomepageData() {
+  if (!process.env.DATABASE_URL) {
+    return fallbackHomepageData;
+  }
+
+  const { prisma } = await import("@/lib/prisma");
+
   const [profile, timeline, projects, interests, lately, socials] = await Promise.all([
     prisma.profile.findFirst(),
     prisma.timelineMilestone.findMany({ orderBy: { sortOrder: "asc" } }),
